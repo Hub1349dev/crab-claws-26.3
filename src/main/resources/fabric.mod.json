@@ -1,0 +1,44 @@
+{
+    "schemaVersion": 1,
+
+    "id": "crabclaws",
+    "version": "${version}",
+
+    "depends": {
+        "java": ">=25",
+        "minecraft": ">=26.3 <26.4",
+        "fabricloader": ">=0.20.1",
+        "fabric-api": "*"
+    },
+
+    "name": "Crab Claws",
+    "description": "Place/Break blocks from a distance with these Crab Claws!",
+
+    "icon": "assets/crabclaws/icon.png",
+
+    "license": "UNLICENSED",
+    "authors": [
+        {
+            "name": "luavixen",
+            "contact": {
+                "email": "lua@foxgirl.dev",
+                "website": "https://foxgirl.dev/"
+            }
+        },
+        {
+            "name": "Lupin",
+            "contact": {
+                "website": "https://www.youtube.com/@LupinYT"
+            }
+        }
+    ],
+    "contributors": [
+        "Hub1349dev (port 26.3)"
+    ],
+
+    "entrypoints": {
+        "main": [
+            "dev.foxgirl.crabclaws.CrabclawsMod"
+        ]
+    }
+}
